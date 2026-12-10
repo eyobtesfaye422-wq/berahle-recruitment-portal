@@ -1,7 +1,7 @@
 services:
   - type: web
     name: berahle-recruitment
-    runtime: docker
+    env: docker
     plan: free
 
     envVars:
