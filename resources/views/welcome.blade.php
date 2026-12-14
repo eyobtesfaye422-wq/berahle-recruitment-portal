@@ -72,7 +72,9 @@ Berahle District Health Office
 <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
 
 <li class="nav-item">
-<a class="btn btn-warning ms-3" href="#">Login</a>
+    <a class="btn btn-warning ms-3" href="{{ route('login') }}">
+        Login
+    </a>
 </li>
 
 </ul>
@@ -99,16 +101,12 @@ Welcome to the Official Berahle District Health Office Recruitment Portal
 
 </p>
 
-<a href="#" class="btn btn-light btn-lg mt-3">
-
-View Vacancies
-
+<a href="{{ route('job-vacancies.index') }}" class="btn btn-light btn-lg mt-3">
+    View Vacancies
 </a>
 
-<a href="#" class="btn btn-warning btn-lg mt-3">
-
-Apply Now
-
+<a href="{{ route('job-vacancies.index') }}" class="btn btn-warning btn-lg mt-3">
+    Apply Now
 </a>
 
 </div>
